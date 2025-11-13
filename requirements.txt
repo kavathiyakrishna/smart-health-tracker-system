@@ -1,0 +1,12 @@
+streamlit
+scikit-learn
+pandas
+numpy
+joblib
+fastapi
+uvicorn
+speechrecognition    # optional
+transformers         # optional for sentiment
+torch                # if using transformer models
+librosa              # optional for prosody
+matplotlib
